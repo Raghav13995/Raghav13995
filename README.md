@@ -1,12 +1,6 @@
 <div align="center">
 
-<!-- Top Header -->
-<table width="100%" border="0">
-  <tr>
-    <td align="left"><strong>Hi, I'm Raghav 👋 <code>&lt;/&gt;</code></strong></td>
-    <td align="right"><code>BUILD • LEARN • EXPLORE ✨</code></td>
-  </tr>
-</table>
+
 
 <!-- Hero Banner -->
 <img src="./assets/hero-banner.svg" alt="Raghav Agrawal - Software Engineer @ Impetus Technologies" width="100%" />
