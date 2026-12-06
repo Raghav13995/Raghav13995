@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" height="auto">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f14" />
+      <stop offset="55%" stop-color="#0d1715" />
+      <stop offset="100%" stop-color="#112218" />
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a3e635" />
+      <stop offset="50%" stop-color="#bef264" />
+      <stop offset="100%" stop-color="#ffffff" />
+    </linearGradient>
+    <linearGradient id="mountainGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4ade80" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#0d1715" stop-opacity="0.95" />
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#a3e635" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="320" rx="18" fill="url(#bgGrad)" />
+  <rect width="1200" height="320" rx="18" fill="url(#grid)" />
+
+  <!-- Subtle glowing mountains on the right -->
+  <polygon points="560,320 710,165 860,320" fill="url(#mountainGrad)" />
+  <polygon points="690,320 820,130 960,320" fill="url(#mountainGrad)" opacity="0.7" />
+  <polyline points="710,165 760,215 820,130 890,225" fill="none" stroke="#a3e635" stroke-width="2" stroke-opacity="0.6" />
+
+  <!-- Stars / sparkles -->
+  <circle cx="680" cy="70" r="2" fill="#bef264" opacity="0.8" />
+  <circle cx="760" cy="48" r="1.5" fill="#ffffff" opacity="0.6" />
+  <circle cx="620" cy="120" r="2" fill="#a3e635" opacity="0.7" />
+  <circle cx="940" cy="60" r="2" fill="#bef264" opacity="0.7" />
+
+  <!-- Floating terminal sign on right -->
+  <rect x="980" y="38" width="180" height="78" rx="10" fill="#0d1512" stroke="#a3e635" stroke-opacity="0.45" stroke-width="1.5" />
+  <text x="1000" y="66" font-family="'Courier New', monospace" font-size="16" font-weight="bold" fill="#bef264">Dream Bigger</text>
+  <text x="1000" y="88" font-family="'Courier New', monospace" font-size="16" font-weight="bold" fill="#bef264">Build Better</text>
+  <text x="1000" y="106" font-family="'Courier New', monospace" font-size="16" font-weight="bold" fill="#86efac">...</text>
+
+  <!-- Main Name -->
+  <text x="54" y="112" font-family="'Courier New', Consolas, monospace" font-size="54" font-weight="900" letter-spacing="3" fill="url(#nameGrad)">RAGHAV AGRAWAL</text>
+
+  <!-- Subtitle -->
+  <text x="56" y="156" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" fill="#e2e8f0">
+    Software Engineer <tspan fill="#a3e635" font-weight="700"> @ Impetus Technologies</tspan>
+  </text>
+
+  <!-- Tagline -->
+  <text x="56" y="196" font-family="'Courier New', Consolas, monospace" font-size="17" fill="#94a3b8">
+    // Engineering systems. Exploring intelligence.
+  </text>
+
+  <!-- Domain Pills -->
+  <g transform="translate(56, 232)">
+    <rect x="0" y="0" width="182" height="36" rx="18" fill="#16202a" stroke="#334155" stroke-width="1" />
+    <text x="18" y="23" font-family="'Segoe UI', sans-serif" font-size="13.5" fill="#e2e8f0">&lt;/&gt; Backend Engineering</text>
+
+    <rect x="196" y="0" width="166" height="36" rx="18" fill="#16202a" stroke="#334155" stroke-width="1" />
+    <text x="214" y="23" font-family="'Segoe UI', sans-serif" font-size="13.5" fill="#e2e8f0">🗄️ Data Engineering</text>
+
+    <rect x="376" y="0" width="132" height="36" rx="18" fill="#16202a" stroke="#334155" stroke-width="1" />
+    <text x="394" y="23" font-family="'Segoe UI', sans-serif" font-size="13.5" fill="#e2e8f0">🤖 Agentic AI</text>
+
+    <rect x="522" y="0" width="150" height="36" rx="18" fill="#16202a" stroke="#334155" stroke-width="1" />
+    <text x="540" y="23" font-family="'Segoe UI', sans-serif" font-size="13.5" fill="#e2e8f0">☁️ Google Cloud</text>
+  </g>
+</svg>
