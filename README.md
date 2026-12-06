@@ -1,125 +1,187 @@
-<!-- PROFILE HEADER -->
+&#x20;\<div align="center">
 
-<div align="center">
+# Hi, I'm Raghav 👋 💻
 
-<img src="./assets/github-banner.png" width="100%" />
+\<img src="./assets/profile-banner.png" width="100%" alt="Raghav Agrawal - Software Engineer" />
 
-# RAGHAV AGRAWAL
+### SOFTWARE ENGINEER · BUILDER · EXPLORER
 
-### ENGINEERING SYSTEMS. EXPLORING INTELLIGENCE.
+`Backend Engineering` · `Data Engineering` · `Agentic AI`
 
-**Software Engineer @ Impetus Technologies**
+[LinkedIn](https://linkedin.com/in/raghav-agrawal) • [GitHub](https://github.com/Raghav13995) • [Email](mailto\:raghavagragrawal2026@gmail.com)
 
-Backend Engineering · Data Engineering · Agentic AI
-
-[LinkedIn](https://linkedin.com/in/raghav-agrawal) · [GitHub](https://github.com/Raghav13995) · [Email](mailto:raghavagragrawal2026@gmail.com)
-
-</div>
+\</div>
 
 ---
 
-## `01` — THE MINDSET
+\<table>
+\<tr>
+\<td width="58%" valign="top">
 
-I build systems at the intersection of software engineering, data, and artificial intelligence.
+## 👨‍💻 About Me
 
-Currently working on enterprise-grade BFSI systems, cloud data pipelines, and agentic AI workflows.
+I'm a software engineer who loves turning complex ideas into scalable systems.
 
-I enjoy understanding what's happening behind the interface — how systems communicate, how data moves, how agents reason, and how everything comes together at scale.
+Currently working at **Impetus Technologies**, exploring the intersection of software engineering, data engineering, and AI.
 
-**Less hype. More engineering.**
+From building backend services to designing cloud data pipelines and experimenting with autonomous AI agents, I enjoy understanding how things work behind the scenes.
 
----
+> ✨ Less hype. More engineering.
 
-## `02` — CURRENTLY BUILDING
+\</td>
+\<td width="42%" valign="top">
 
-**AUTONOMOUS BFSI AI INVESTIGATION SYSTEM**
+## ⚡ Tech Stack
 
-An AI-powered investigation workflow built around a Medallion Lakehouse architecture.
+**Languages**
 
-- Bronze / Silver / Gold data architecture
-- BigQuery and Google Cloud Storage
-- Google ADK and Gemini-powered investigative agents
-- Bounded, read-only data tools
-- Citation verification and human-in-the-loop approvals
-- FastAPI investigation workbench
 
-**Also engineering:** Credit Risk Assessment System using Java, Spring Boot, Microservices, and Spring Security.
 
----
+\
 
-## `03` — MY ENGINEERING STACK
 
-| DOMAIN | TECHNOLOGIES |
-|:--|:--|
-| Languages | Java · Python · C++ · SQL |
-| Backend | Spring Boot · Spring Security · JPA · Hibernate · FastAPI · Node.js |
-| Architecture | REST APIs · Microservices · JWT · RBAC |
-| AI Engineering | LangChain · LangGraph · Google ADK · MCP · RAG · Agentic AI |
-| Data Engineering | PySpark · Apache Airflow · Cloud Composer · Dataproc · ETL |
-| Cloud & Analytics | Google Cloud · BigQuery · GCS |
-| Frontend | React · Redux Toolkit · Tailwind CSS |
-| Databases | MySQL · MongoDB |
+**Backend**
 
----
 
-## `04` — SELECTED ENGINEERING WORK
+\
 
-**01 / GCP DATA ENGINEERING PIPELINE**
 
-`PySpark` `Dataproc` `BigQuery` `GCS` `Airflow`
+**AI & Data**
 
-An end-to-end cloud data pipeline covering ingestion, distributed transformations, workflow orchestration, and analytical processing.
 
-**02 / CREDIT RISK ASSESSMENT SYSTEM**
 
-`Java` `Spring Boot` `Microservices` `MySQL`
 
-A microservices-based credit risk assessment platform with JWT/RBAC security and asynchronous batch processing and notification workflows.
+\
+
+
+**Databases & Tools**
+
+
+
+\
+
+
+\</td>
+\</tr>
+\</table>
 
 ---
 
-## `05` — THE NUMBERS
+## 🚀 Currently Building
 
-- **500+** DSA problems solved
-- **1350** CodeChef rating
-- **9th** State Merit Rank — Class X
-- **8.08/10** B.Tech CGPA
+### Autonomous BFSI AI Investigation System
+
+`Google ADK` `Gemini` `BigQuery` `GCS` `FastAPI`
+
+Working on an AI-powered investigation workflow with:
+
+- Bronze / Silver / Gold Medallion Lakehouse architecture.
+- BigQuery and Google Cloud Storage.
+- Autonomous investigative agents using Google ADK.
+- Bounded read-only data tools and citation verification.
+- Human-in-the-loop investigation review and audit approvals.
 
 ---
 
-## `06` — BEYOND CODE
+## 🛠️ Featured Engineering Work
 
-A little more than engineering:
+\<table>
+\<tr>
+\<td width="50%" valign="top">
+
+### ☁️ GCP Data Engineering Pipeline
+
+**PySpark · Dataproc · BigQuery · Airflow**
+
+An end-to-end data pipeline for ingestion, distributed transformations, workflow orchestration, and analytical processing on Google Cloud.
+
+\</td>
+\<td width="50%" valign="top">
+
+### 🔐 Credit Risk Assessment System
+
+**Java · Spring Boot · Microservices · MySQL**
+
+A microservices-based credit risk assessment platform featuring JWT authentication, role-based access control, and asynchronous batch and notification workflows.
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## 🏆 A Few Numbers
+
+\<table align="center">
+\<tr>
+\<td align="center" width="25%">
+
+### 500+
+
+DSA Problems
+
+\</td>
+\<td align="center" width="25%">
+
+### 1350
+
+CodeChef Rating
+
+\</td>
+\<td align="center" width="25%">
+
+### 9th
+
+State Merit Rank
+
+\</td>
+\<td align="center" width="25%">
+
+### 8.08
+
+B.Tech CGPA
+
+\</td>
+\</tr>
+\</table>
+
+---
+
+## 📊 GitHub Activity
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Raghav13995&show_icons=true&hide_border=true&theme=transparent&title_color=9BE564&icon_color=9BE564](https://github-readme-stats.vercel.app/api?username=Raghav13995\&show_icons=true\&hide_border=true\&theme=transparent\&title_color=9BE564\&icon_color=9BE564)" />
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Raghav13995&layout=compact&hide_border=true&theme=transparent&title_color=9BE564](https://github-readme-stats.vercel.app/api/top-langs/?username=Raghav13995\&layout=compact\&hide_border=true\&theme=transparent\&title_color=9BE564)" />
+
+\<img width="70%" src="[https://streak-stats.demolab.com?user=Raghav13995&hide_border=true&theme=transparent&ring=9BE564&fire=9BE564&currStreakLabel=9BE564](https://streak-stats.demolab.com?user=Raghav13995\&hide_border=true\&theme=transparent\&ring=9BE564\&fire=9BE564\&currStreakLabel=9BE564)" />
+
+\</div>
+
+---
+
+## 🎹 Beyond Code
 
 - 🎹 Piano, synthesizers & music composition
 - 🧠 Competitive programming
-- 🔬 Experimenting with emerging technologies
-- 🚀 Building things that challenge my thinking
+- 🔬 Exploring emerging technologies
+- 📚 Learning something new every day
 
 ---
 
-## `07` — GITHUB ACTIVITY
+\<div align="center">
 
-<div align="center">
+## 🤝 Let's Connect
 
-<img src="https://github-readme-stats.vercel.app/api?username=Raghav13995&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c5ff6b&icon_color=c5ff6b&text_color=ffffff&rank_icon=github" width="49%" />
+Always open to interesting ideas, challenging problems, and meaningful engineering conversations.
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Raghav13995&layout=compact&hide_border=true&bg_color=0d1117&title_color=c5ff6b&text_color=ffffff" width="49%" />
+\<a href="[https://linkedin.com/in/raghav-agrawal](https://linkedin.com/in/raghav-agrawal)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" /> \</a> \<a href="mailto\:raghavagragrawal2026\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a> \<a href="[https://github.com/Raghav13995](https://github.com/Raghav13995)"> \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" /> \</a>
 
-<img src="https://streak-stats.demolab.com?user=Raghav13995&theme=dark&hide_border=true&background=0D1117&ring=C5FF6B&fire=C5FF6B&currStreakLabel=C5FF6B" width="70%" />
+\<br/>\<br/>
 
-</div>
+**BUILD · LEARN · EXPLORE · REPEAT**
 
----
+\<sub>ENGINEERED WITH CURIOSITY. © RAGHAV AGRAWAL\</sub>
 
-<div align="center">
-
-### HAVE AN INTERESTING PROBLEM?
-
-I'm always open to engineering discussions, collaborations, and ideas worth exploring.
-
-**BUILD. BREAK. UNDERSTAND. REBUILD.**
-
-<sub>© RAGHAV AGRAWAL · ENGINEERED WITH CURIOSITY.</sub>
-
-</div>
+\</div>
